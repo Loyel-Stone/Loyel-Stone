@@ -1,4 +1,4 @@
-<p align="center"><img src="https://avatars.githubusercontent.com/u/298192061?v=4" width="120" alt="Loyel Stone GitHub 头像 / GitHub avatar"></p>
+<p align="center"><img src="assets/avatar-circle.png" width="120" alt="Loyel Stone GitHub 头像 / GitHub avatar"></p>
 
 <h1 align="center">Loyel Stone</h1>
 
@@ -132,8 +132,8 @@ My undergraduate capstone involved visual recognition, object detection, and mod
   <img src="assets/badges/qwen-model.svg" width="65" alt="Qwen">
 </p>
 
-<p align="center">实践智能体编排、上下文工程、多智能体协作、模型评估、工作流设计与里程碑驱动的工程验证。<br>
-Working across agent orchestration, context engineering, multi-agent collaboration, model evaluation, workflow design, and milestone-driven engineering validation.</p>
+<p align="center">融合软件工程、人工智能与产品设计，关注系统架构、技术决策与工程交付，并通过智能体协作、上下文工程和模型评估持续拓展研发能力。<br>
+Combining software engineering, artificial intelligence, and product design, with a focus on system architecture, technical decision-making, and product delivery. Extending development capabilities through agent collaboration, context engineering, and model evaluation.</p>
 
 <h2 align="center">✦  正在探索 / Now</h2>
 
