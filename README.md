@@ -83,14 +83,19 @@ My undergraduate capstone involved visual recognition, object detection, and mod
   <img src="assets/badges/windows.svg" width="86" alt="Windows">
 </p>
 
-<p align="center"><strong>平台实践与探索 / Platform practice &amp; exploration</strong></p>
+<p align="center"><strong>平台实践 / Platforms in practice</strong></p>
 
 <p align="center">
   <img src="assets/badges/linux.svg" width="65" alt="Linux">
   <img src="assets/badges/ubuntu.svg" width="76" alt="Ubuntu">
+  <img src="assets/badges/web.svg" width="58" alt="Web">
+</p>
+
+<p align="center"><strong>平台探索 / Platforms being explored</strong></p>
+
+<p align="center">
   <img src="assets/badges/ios.svg" width="52" alt="iOS">
   <img src="assets/badges/android.svg" width="82" alt="Android">
-  <img src="assets/badges/web.svg" width="58" alt="Web">
 </p>
 
 <p align="center"><strong>工程工具 / Engineering Tools</strong></p>
